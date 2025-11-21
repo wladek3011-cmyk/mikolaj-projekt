@@ -1,0 +1,64 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Importing Playfair Display from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Keeping other font imports for potential fallbacks */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Nunito:wght@400;500;600;700&family=Nunito+Sans:wght@400;600;700&family=Poppins:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&family=Rubik:wght@400;500;600;700&display=swap');
+
+body {
+  /* Setting Playfair Display as the main font for the entire application */
+  font-family: 'Playfair Display', serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Overriding font-serif to use Playfair Display */
+.font-serif {
+  font-family: 'Playfair Display', serif !important;
+}
+
+/* Force Playfair Display on elements */
+h1, h2, h3, h4, h5, h6,
+p, span, div, button, input, select, textarea, li {
+  font-family: 'Playfair Display', serif;
+}
+
+.perspective-2000 {
+  perspective: 2000px;
+}
+
+@layer utilities {
+  .transform-gpu {
+    transform: translateZ(0);
+    backface-visibility: hidden;
+  }
+}
+
+.bg-top-section {
+  background-image: url('https://i.postimg.cc/635PQYss/tlo-sg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bg-bottom-section {
+  background-image: url('https://i.postimg.cc/7htJfd4z/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Custom utility for text stroke */
+.text-stroke-2 {
+  -webkit-text-stroke-width: 2px;
+}
+
+.text-stroke-amber-900 {
+  -webkit-text-stroke-color: rgba(120, 53, 15, 0.1);
+}
